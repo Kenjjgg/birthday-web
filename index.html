@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulang tahun awa!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="confetti-canvas"></canvas>
+    <div class="balloon-container"></div>
+
+    <section id="scene-gift" class="scene active">
+        <div class="gift-box" id="gift-box">
+            <div class="gift-lid"></div>
+            <div class="gift-box-body"></div>
+        </div>
+        <p class="gift-message">Ada satu dan lain hal buat awa... (Klik kadonya!)</p>
+    </section>
+
+    <section id="scene-main" class="scene">
+        <div class="container">
+            <h1 id="main-message"></h1>
+            <p id="sub-message"></p>
+            <button id="surprise-button" class="hidden">
+                Klik lagi!
+                <span class="confetti-emoji">🎉</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="scene-cake" class="scene">
+        <div class="container">
+            <h1 id="cake-title">Tadaa! Ini untukmu!</h1>
+            <svg class="svg-cake" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                <path class="plate" d="M 20 180 Q 100 200 180 180 L 180 170 Q 100 190 20 170 Z" />
+                <path class="layer layer-1" d="M 30 170 Q 100 190 170 170 L 170 130 Q 100 150 30 130 Z" />
+                <path class="icing icing-1" d="M 30 130 Q 50 140 70 130 Q 90 120 110 130 Q 130 140 150 130 Q 160 125 170 130 L 170 120 Q 100 140 30 120 Z" />
+                <path class="layer layer-2" d="M 40 120 Q 100 140 160 120 L 160 80 Q 100 100 40 80 Z" />
+                <path class="icing icing-2" d="M 40 80 Q 60 90 80 80 Q 100 70 120 80 Q 140 90 160 80 L 160 70 Q 100 90 40 70 Z" />
+                <g class="candle-group group-1"><rect class="candle-body" x="75" y="40" width="10" height="30" rx="2" /><path class="flame" d="M 80 40 Q 75 30 80 20 Q 85 30 80 40 Z" /></g>
+                <g class="candle-group group-2"><rect class="candle-body" x="95" y="45" width="10" height="25" rx="2" /><path class="flame" d="M 100 45 Q 95 35 100 25 Q 105 35 100 45 Z" /></g>
+                <g class="candle-group group-3"><rect class="candle-body" x="115" y="40" width="10" height="30" rx="2" /><path class="flame" d="M 120 40 Q 115 30 120 20 Q 125 30 120 40 Z" /></g>
+            </svg>
+            <p class="cake-message">Make a wish!</p>
+            <button id="blow-candle-button">Tiup Lilin!</button>
+        </div>
+    </section>
+
+    <section id="scene-personal" class="scene">
+        <div class="container">
+            <h1 id="personal-title">Sedikit catatan...</h1>
+            <p id="personal-message"></p> 
+            <button id="personal-next-button">Lanjut</button>
+        </div>
+    </section>
+
+    <section id="scene-final" class="scene">
+        <div class="container">
+            <h1 id="final-message"></h1>
+            <p id="final-sub-message"></p>
+        </div>
+    </section>
+
+    <audio id="click-sfx" src="click.wav" preload="auto"></audio>
+    <audio id="confetti-sfx" src="confetti.mp3" preload="auto"></auto>
+    <audio id="birthday-song" src="happy_birthday.mp3" preload="auto"></audio>
+    <audio id="blow-sfx" src="blow.wav" preload="auto"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/confetti-js@0.0.18/dist/index.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
